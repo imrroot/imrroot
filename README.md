@@ -80,12 +80,18 @@ Interests      → Networking • VPN Clients • Desktop Applications • UI/UX
 If you like my projects and want to support their development:
 
 <br>
+ 
 
+| Asset | Network | Address |
+| :--- | :--- | :--- |
+| **ETH** | Ethereum | `0x405Ac3ECAbfF883c6e5e03913Eb48e5a72603452` |
+| **LTC** | Litecoin | `ltc1qhsa469ug6zqhx3xqgutjhpdrmlg28fn9dx858f` |
+| **TON** | Toncoin | `UQBV_3pzOGnpeVqAnNMgcAmmXFdrkNmlogsJ_1qnI_n7VeXy` |
+| **BNB** | BNB Chain | `bnb1l5xaekqs7g7txvwt57grhpeaq9qewv0pvfesek` |
+| **USDT (ETH)** | ERC-20 | `0x405Ac3ECAbfF883c6e5e03913Eb48e5a72603452` |
+| **USDT (TRON)** | TRC-20 | `TENHrpXoe6w1u5V56stvaU9kiTUkTWBYD2` |
 
-
-[![Telegram](https://img.shields.io/badge/Contact-Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)](https://t.me/MrRooot)
-
-</div>
+---
 
 ---
 
